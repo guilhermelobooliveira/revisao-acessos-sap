@@ -1,0 +1,19 @@
+{
+  "sensitive_permissions": [
+    {
+      "id": "REGRA-DEMO-001",
+      "permission": "Z_DEMO_USER_ADMIN",
+      "severity": "alta",
+      "reason": "Permissão sintética de administração de usuários; revisar necessidade e escopo no cenário de demonstração."
+    }
+  ],
+  "conflicts": [
+    {
+      "id": "REGRA-DEMO-002",
+      "permission_a": "Z_DEMO_VENDOR_CREATE",
+      "permission_b": "Z_DEMO_VENDOR_PAY",
+      "severity": "critica",
+      "reason": "Combinação sintética de cadastro e pagamento de fornecedor; avaliar segregação de atividades no exemplo."
+    }
+  ]
+}
