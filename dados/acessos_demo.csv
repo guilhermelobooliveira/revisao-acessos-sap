@@ -1,0 +1,7 @@
+user_id,user_name,role_id,role_name,permission
+USR-DEMO-001,Ana Exemplo,ROLE-DEMO-CADASTRO,Cadastro fictício,Z_DEMO_VENDOR_CREATE
+USR-DEMO-001,Ana Exemplo,ROLE-DEMO-FINANCEIRO,Financeiro fictício,Z_DEMO_VENDOR_PAY
+USR-DEMO-002,Caio Exemplo,ROLE-DEMO-ADMIN,Administração fictícia,Z_DEMO_USER_ADMIN
+USR-DEMO-003,Bia Exemplo,ROLE-DEMO-CONSULTA,Consulta fictícia,Z_DEMO_REPORT_VIEW
+USR-DEMO-004,Davi Exemplo,ROLE-DEMO-ADMIN,Administração fictícia,Z_DEMO_USER_ADMIN
+USR-DEMO-004,Davi Exemplo,ROLE-DEMO-CADASTRO,Cadastro fictício,Z_DEMO_VENDOR_CREATE
